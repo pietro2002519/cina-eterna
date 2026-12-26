@@ -20,3 +20,10 @@ Strumento utilizzato: ChatGPT con Codex, modello GPT-6. Questa relazione disting
 
 **Limiti.** Le verifiche descritte sono state eseguite dall’assistente. Le letture visive sono interpretazioni didattiche. Le schede originali permettono di controllare attribuzioni e datazioni.
 
+## Sessione 3
+
+**Richiesta.** Ricontrollare la consegna punto per punto, aprire gli allegati e correggere i difetti trovati.
+
+**Modifiche.** L’assistente ha sostituito i collegamenti ai sorgenti HTML nel README con le pagine pubblicate. Ha corretto il testo alternativo del cavallo dopo averlo confrontato con la fotografia e allineato il nome accessibile del pulsante dei preferiti al testo visibile. Aprendo opera.html senza parametri si vede la prima opera. Un identificativo inesistente continua a produrre un messaggio specifico.
+
+**Verifica.** Sul sito pubblicato l’assistente ha controllato le sei pagine alle tre larghezze richieste e ha provato la navigazione da tastiera. Ha confrontato le 30 righe con i dati di riserva, aperto le immagini e controllato gli inventari tramite API. Ha simulato la mancanza di dati e provato una richiesta con un identificativo inesistente. Il PDF è stato scaricato e visualizzato, i file Markdown sono stati aperti e l’archivio ZIP è stato controllato. I test automatici di accessibilità non sostituiscono una prova con utenti reali.
