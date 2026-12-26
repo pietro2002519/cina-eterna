@@ -23,7 +23,7 @@ const source = '<a href="https://www.clevelandart.org/open-access">Cleveland Mus
 const picture = o => '<img loading="lazy" src="immagini/'+o.immagine+'" alt="'+clean(o.alt)+'">';
 const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></svg>';
 function saveButton(o, full=false) {
-  return `<button class="${full?'':'save'}" data-id="${o.id}" aria-label="Preferiti · ${clean(o.titolo)}" aria-pressed="${saved.has(o.id)}">${full?(saved.has(o.id)?'Rimuovi dai preferiti':'Salva nei preferiti'):bookmark}</button>`;
+  return `<button class="${full?'':'save'}" data-id="${o.id}" aria-label="${full?(saved.has(o.id)?'Rimuovi dai preferiti':'Salva nei preferiti'):'Preferiti'} · ${clean(o.titolo)}" aria-pressed="${saved.has(o.id)}">${full?(saved.has(o.id)?'Rimuovi dai preferiti':'Salva nei preferiti'):bookmark}</button>`;
 }
 function card(o) {
   const h = page==='index'?'h3':'h2';
@@ -80,7 +80,7 @@ async function museum(o){
   }catch{ area.textContent='Il museo non risponde. Riprova più tardi o visita la scheda originale.'; }
 }
 function detail(){
-  const o=catalog.find(item=>item.id===query.get('id'));
+  const o=query.has('id')?catalog.find(item=>item.id===query.get('id')):catalog[0];
   if(!o) return '<h1>Opera non trovata</h1><a href="collezione.html">Sfoglia il catalogo</a>';
   document.title=o.titolo+' · Cina Eterna';
   return `<article class="detail"><div><a href="immagini/${o.immagine}">${picture(o)}Apri l’immagine intera</a></div>
@@ -107,7 +107,7 @@ function render(){
   grid.innerHTML=(fallback?'<p role="alert">Dati online non disponibili. Stai consultando la copia locale.</p>':'')+
     (page==='opera'?detail():page==='dinastie'?timeline():tiles)+
     '<p class="small">Immagini e dati · '+source+'</p>';
-  if(document.querySelector('#museum')) museum(catalog.find(o=>o.id===query.get('id')));
+  if(document.querySelector('#museum')) museum(query.has('id')?catalog.find(o=>o.id===query.get('id')):catalog[0]);
 }
 function notify(text){
   const box=document.querySelector('#notice');
@@ -140,7 +140,10 @@ if(grid){
     catch{notify('Salvataggio disponibile solo in questa pagina.');}
     if(download){render();(grid.querySelector('button')||grid.querySelector('a'))?.focus();return;}
     b.setAttribute('aria-pressed',saved.has(id));
-    if(page==='opera')b.textContent=saved.has(id)?'Rimuovi dai preferiti':'Salva nei preferiti';
+    if(page==='opera'){
+      b.textContent=saved.has(id)?'Rimuovi dai preferiti':'Salva nei preferiti';
+      b.setAttribute('aria-label',b.textContent+' · '+catalog.find(o=>o.id===id).titolo);
+    }
   };
   if(download)download.onclick=()=>{
     if(!window.Papa){notify('Libreria CSV non disponibile. Ricarica la pagina.');return;}

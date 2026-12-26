@@ -7,16 +7,16 @@ Il museo si rivolge a studenti e visitatori italofoni che si avvicinano all’ar
 
 | Pagina | Funzione |
 | --- | --- |
-| [Home](index.html) | Introduzione e tre opere in primo piano |
-| [Collezione](collezione.html) | Ricerca per testo e filtri combinabili |
-| [Dinastie](dinastie.html) | Nove periodi con collegamenti al catalogo filtrato |
-| [Opera](opera.html?id=132819) | Immagine intera, descrizione e dati del museo |
-| [Preferiti](preferiti.html) | Selezione locale ed esportazione CSV |
-| [Il progetto](progetto.html) | Confronto fra due opere, finalità e crediti |
+| [Home](https://pietro2002519.github.io/cina-eterna/index.html) | Introduzione e tre opere in primo piano |
+| [Collezione](https://pietro2002519.github.io/cina-eterna/collezione.html) | Ricerca per testo e filtri combinabili |
+| [Dinastie](https://pietro2002519.github.io/cina-eterna/dinastie.html) | Nove periodi con collegamenti al catalogo filtrato |
+| [Opera](https://pietro2002519.github.io/cina-eterna/opera.html?id=132819) | Immagine intera, descrizione e dati del museo |
+| [Preferiti](https://pietro2002519.github.io/cina-eterna/preferiti.html) | Selezione locale ed esportazione CSV |
+| [Il progetto](https://pietro2002519.github.io/cina-eterna/progetto.html) | Confronto fra due opere, finalità e crediti |
 
 ## Dati e funzionamento
 
-HTML, CSS e JavaScript nativi. GitHub Pages serve la radice del ramo main. Non è richiesta compilazione. Aprendo index.html direttamente dal disco viene usata una copia statica dei dati.
+HTML, CSS e JavaScript nativi. GitHub Pages serve la radice del ramo main. Non è richiesta compilazione. Per provare tutte le funzioni usare il sito pubblico. Aprendo index.html da disco si consulta una copia statica dei dati. I browser possono isolare i preferiti fra file locali.
 
 Il curatore aggiorna le righe di [Google Sheets pubblicato in CSV](https://docs.google.com/spreadsheets/d/e/2PACX-1vSb1d9HQ1v0SBtiKRbUpKVH8UIj40UdlJkmtaR8b3obk4sCfLYPc62IIgb1-QCp2SIVKQYF1lCyDRp6/pub?gid=0&single=true&output=csv). Le modifiche sono visibili al successivo caricamento dopo la ripubblicazione di Google. In caso di errore il sito segnala l’uso della copia dati/opere.json. Per il formato e le copie locali si veda la [scheda dati](dati/SCHEMA.md).
 
@@ -28,7 +28,7 @@ La [Open Access API del Cleveland Museum of Art](https://openaccess-api.clevelan
 
 - Fotografie, dati delle opere e riferimenti cronologici derivano dalle schede del [Cleveland Museum of Art](https://www.clevelandart.org/open-access), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Ogni scheda rimanda all’originale tramite il numero d’inventario. Immagine di apertura di [Du Jin](https://www.clevelandart.org/art/1954.582).
 - [EB Garamond](font/ebgaramond.txt) e [DM Sans](font/dmsans.txt) da Google Fonts, SIL OFL 1.1. I file sono ospitati nel progetto.
-- Testi italiani e codice realizzati con ChatGPT e Codex (GPT-6). Il [resoconto](progettazione/resoconto-ai.md) documenta il contributo dell’AI. La [moodboard](progettazione/moodboard.pdf) presenta le scelte grafiche.
+- Testi italiani e codice realizzati con ChatGPT e Codex (GPT-6). Il [resoconto](progettazione/resoconto-ai.md) documenta il contributo dell’AI. La [moodboard](https://pietro2002519.github.io/cina-eterna/progettazione/moodboard.pdf) presenta le scelte grafiche.
 
 ## Prove ripetibili
 
