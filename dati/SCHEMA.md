@@ -11,7 +11,7 @@ Il curatore gestisce 30 righe in [Google Sheets](https://docs.google.com/spreads
 | data | testo | Fine VII–VIII secolo | Datazione storica con eventuale incertezza |
 | materiale | categoria | Ceramica | Gruppo principale per il filtro |
 | immagine | nome file | 67.jpg | Fotografia in immagini/ |
-| alt | testo | Cavallo ocra con sella verde e una zampa anteriore piegata | Alternativa testuale |
+| alt | testo | Cavallo ocra in piedi con criniera chiara, sella gialla e finimenti verdi | Alternativa testuale |
 | descrizione | testo | Segui il profilo della criniera fino alla sella. | Incipit della lettura visiva |
 | inventario | stringa univoca | 1955.295 | Collegamento alla pagina del museo |
 

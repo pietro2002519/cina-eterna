@@ -6,7 +6,7 @@ window.archivio = [
     "data": "Fine VII–VIII secolo",
     "materiale": "Ceramica",
     "immagine": "67.jpg",
-    "alt": "Cavallo ocra con sella verde e una zampa anteriore piegata",
+    "alt": "Cavallo ocra in piedi con criniera chiara, sella gialla e finimenti verdi",
     "descrizione": "Segui il profilo della criniera fino alla sella. Le colature di vetrina cambiano colore sul dorso e suggeriscono la trama di una coperta.",
     "inventario": "1955.295"
   },
