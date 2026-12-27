@@ -1,3 +1,3 @@
 # Uso dell’AI
 
-Ho usato ChatGPT e Codex (GPT-6) per creare i contenuti, scrivere il codice e verificare il sito.
+ChatGPT e Codex mi hanno aiutato a scrivere il codice, risolvere alcuni problemi tecnici e rifinire i testi in italiano.
