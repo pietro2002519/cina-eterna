@@ -73,9 +73,17 @@ function timeline(){
 async function museum(o){
   const area=document.querySelector('#museum');
   try{
-    const url='https://openaccess-api.clevelandart.org/api/artworks/'+o.id+'?fields=id,title,measurements,accession_number';
-    const {data}=await (await request(url)).json();
-    if(String(data.id)!==o.id || !data.title) throw Error();
+    const url='https://openaccess-api.clevelandart.org/api/artworks/'+o.id+'?fields=title,measurements,accession_number,id';
+    let response;
+    try{
+      response=await request(url);
+    }catch(error){
+      // Una risposta in cache può essere priva delle intestazioni CORS.
+      if(!(error instanceof TypeError) && error.name!=='TimeoutError') throw error;
+      response=await request(url+'&_='+Date.now());
+    }
+    const {data}=await response.json();
+    if(String(data.id)!==String(o.id) || !data.title) throw Error();
     area.textContent=data.title+' · Inv. '+data.accession_number+' · '+(data.measurements||'Misure non disponibili');
   }catch{ area.textContent='Il museo non risponde. Riprova più tardi o visita la scheda originale.'; }
 }
