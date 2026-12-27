@@ -22,7 +22,7 @@ Il curatore aggiorna le righe di [Google Sheets pubblicato in CSV](https://docs.
 
 [Papa Parse 5.5.3](https://cdn.jsdelivr.net/npm/papaparse@5.5.3/papaparse.min.js) da jsDelivr gestisce virgole e virgolette nei testi del foglio ed esporta i preferiti con protezione dalle formule. [Licenza MIT](https://github.com/mholt/PapaParse/blob/5.5.3/LICENSE).
 
-La [Open Access API del Cleveland Museum of Art](https://openaccess-api.clevelandart.org/) restituisce senza chiave titolo originale, numero d’inventario e misure per [id dell’opera](https://openaccess-api.clevelandart.org/api/artworks/132819?fields=id,title,measurements,accession_number). Se il servizio non risponde, rimangono disponibili il testo locale, la foto e il collegamento al museo.
+La [Open Access API del Cleveland Museum of Art](https://openaccess-api.clevelandart.org/) restituisce senza chiave titolo originale, numero d’inventario e misure per [id dell’opera](https://openaccess-api.clevelandart.org/api/artworks/132819?fields=title,measurements,accession_number,id). In caso di errore di rete o di timeout il sito riprova una volta. Se il servizio non risponde, rimangono disponibili il testo locale, la foto e il collegamento al museo.
 
 ## Fonti e licenze
 
