@@ -28,7 +28,11 @@ La [Open Access API del Cleveland Museum of Art](https://openaccess-api.clevelan
 
 - Fotografie, dati delle opere e riferimenti cronologici derivano dalle schede del [Cleveland Museum of Art](https://www.clevelandart.org/open-access), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Ogni scheda rimanda all’originale tramite il numero d’inventario. Immagine di apertura di [Du Jin](https://www.clevelandart.org/art/1954.582).
 - [EB Garamond](font/ebgaramond.txt) e [DM Sans](font/dmsans.txt) da Google Fonts, SIL OFL 1.1. I file sono ospitati nel progetto.
-- Testi italiani e codice realizzati con ChatGPT e Codex (GPT-6). Il [resoconto](progettazione/resoconto-ai.md) documenta il contributo dell’AI. La [moodboard](https://pietro2002519.github.io/cina-eterna/progettazione/moodboard.pdf) presenta le scelte grafiche.
+- Testi italiani e codice realizzati con ChatGPT e Codex (GPT-6). Il [resoconto](progettazione/resoconto-ai.md) documenta il contributo dell’AI.
+
+[**Moodboard con il cavallo Tang · PDF**](https://pietro2002519.github.io/cina-eterna/progettazione/moodboard.pdf?v=b2cd0bc)
+
+[![Moodboard con il cavallo Tang, ritagli di carta e schizzi a matita](progettazione/cavallo-tang.png)](https://pietro2002519.github.io/cina-eterna/progettazione/moodboard.pdf?v=b2cd0bc)
 
 ## Prove ripetibili
 
